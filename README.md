@@ -21,7 +21,7 @@ Currently building [**Masar X**](https://github.com/Masar-X/Masar-x) — a bilin
 - **[marcelscruz / dev-resources](https://github.com/marcelscruz/dev-resources)** — 8 merged tool entries
 - **[PavinLoader campaign](https://github.com/fotedev/pavinloader-easeus-campaign)** — YARA/Sigma detection rules for the fake-crack malware campaign
 - **[Proton Localization Community](https://proton.crowdin.com)** — Volunteer Arabic Translator *(accepted 2026-11-22)* — translating Proton VPN, Mail, Pass, Drive, Lumo & Authenticator
-- **One Million Prompters** certified — Dubai Future Foundation
+- **Certified:** [One Million Prompters](https://dub.ai/omp) — Dubai Future Foundation · **AI For Everyone (AI4E)** — ITI / Mahara-Tech, Ministry of Communications and Information Technology *(Nov 2026, verification `ITSM7Eb451`)*
 
 ### Tech Stack
 
