@@ -8,18 +8,19 @@
 
 </div>
 
-Currently building [**Masar X**](https://github.com/fotedev/Masar-x-next) — a bilingual AI study platform for university students, with AI-powered document search and streaming study assistance (Next.js, Supabase, Electron, Expo).
+Currently building [**Masar X**](https://github.com/Masar-X/Masar-x) — a bilingual AI study platform for university students, with AI-powered document search and streaming study assistance (Next.js, Supabase, Electron, Expo).
 
 ### Open Source & Security
 
 - **[NousResearch / hermes-agent](https://github.com/NousResearch/hermes-agent)** — Credited Contributor
-  - [#109834](https://github.com/NousResearch/hermes-agent/pull/109834) — `fix(cli): honour key_env/api_key in config.yaml model.aliases entries` *(salvaged into [Teknium's #114809](https://github.com/NousResearch/hermes-agent/pull/114809) on `main`; authorship preserved by cherry-pick)*
+  - [#109834](https://github.com/NousResearch/hermes-agent/pull/109834) — `fix(cli): honour key_env/api_key in config.yaml model.aliases entries` *(salvaged into [Teknium's #114809](https://github.com/NousResearch/hermes-agent/pull/114809) on `main`; authorship preserved — the commit is now vendored in ~55 downstream forks)*
   - [#122144](https://github.com/NousResearch/hermes-agent/pull/122144) — `fix(windows): respawn gateway on the venv interpreter when captured argv leads with the base interpreter` *(open)*
 - **[MiniMax-AI / minimax-code](https://github.com/MiniMax-AI/minimax-code)** — Responsible Disclosure
   - [#141](https://github.com/MiniMax-AI/minimax-code/issues/141) — Insecure plaintext storage of Telegram bot tokens and Windows NTFS permission fallbacks in `@mavis/local-runtime` *(acknowledged by vendor; independently audited by the community)*
-- **[JetBrains / swot](https://github.com/JetBrains/swot)** — merged code ([#41592](https://github.com/JetBrains/swot/pull/41592))
+- **[JetBrains / swot](https://github.com/JetBrains/swot)** — merged code, both PRs in ([#41592](https://github.com/JetBrains/swot/pull/41592) · [#41591](https://github.com/JetBrains/swot/pull/41591)) — added Assiut National University to the student-verification database
 - **[marcelscruz / dev-resources](https://github.com/marcelscruz/dev-resources)** — 8 merged tool entries
 - **[PavinLoader campaign](https://github.com/fotedev/pavinloader-easeus-campaign)** — YARA/Sigma detection rules for the fake-crack malware campaign
+- **[Proton Localization Community](https://proton.crowdin.com)** — Volunteer Arabic Translator *(accepted 2026-11-22)* — translating Proton VPN, Mail, Pass, Drive, Lumo & Authenticator
 - **One Million Prompters** certified — Dubai Future Foundation
 
 ### Tech Stack
