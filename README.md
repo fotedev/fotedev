@@ -19,6 +19,7 @@ Currently building [**Masar X**](https://github.com/Masar-X/Masar-x) — a bilin
   - [#141](https://github.com/MiniMax-AI/minimax-code/issues/141) — Insecure plaintext storage of Telegram bot tokens and Windows NTFS permission fallbacks in `@mavis/local-runtime` *(acknowledged by vendor; independently audited by the community)*
 - **[JetBrains / swot](https://github.com/JetBrains/swot)** — merged code, both PRs in ([#41592](https://github.com/JetBrains/swot/pull/41592) · [#41591](https://github.com/JetBrains/swot/pull/41591)) — added Assiut National University to the student-verification database
 - **[marcelscruz / dev-resources](https://github.com/marcelscruz/dev-resources)** — 8 merged tool entries
+- **[ashkulz / committers.top](https://github.com/ashkulz/committers.top)** — merged [#154](https://github.com/ashkulz/committers.top/pull/154): dark mode with a theme toggle *(fixes a 15-month-old feature request; +276/−3; changes requested once, then approved)*
 - **[PavinLoader campaign](https://github.com/fotedev/pavinloader-easeus-campaign)** — YARA/Sigma detection rules for the fake-crack malware campaign
 - **[Proton Localization Community](https://proton.crowdin.com)** — Volunteer Arabic Translator *(accepted 2026-11-22)* — translating Proton VPN, Mail, Pass, Drive, Lumo & Authenticator
 - **Certified:** [One Million Prompters](https://dub.ai/omp) — Dubai Future Foundation · **AI For Everyone (AI4E)** — ITI / Mahara-Tech, Ministry of Communications and Information Technology *(Nov 2026, verification `ITSM7Eb451`)*
